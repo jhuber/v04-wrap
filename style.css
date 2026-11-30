@@ -14,6 +14,10 @@ body { margin: 0; }
 .marke { color: #24231f; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-decoration: none; }
 /* Zusatztext wirkt zurückhaltend. */
 .profil, .listen-kopf span { color: #716e66; font-size: 14px; }
+/* QR-Code und Beschriftung verlinken zum Repository. */
+.repo-link { display: flex; align-items: center; gap: 8px; color: #24231f; font-size: 12px; font-weight: 700; text-decoration: none; }
+/* Der weiße Rand hält die QR-Module gut scanbar. */
+.repo-qr { width: 42px; height: 42px; border: 1px solid #ded9ce; background: #fff; }
 /* Hauptinhalt sitzt mittig auf der Seite. */
 main { max-width: 1120px; margin: 0 auto; padding: 70px 32px 48px; }
 /* Kleine Einleitung hebt sich mit der Akzentfarbe ab. */
