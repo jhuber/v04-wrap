@@ -1,0 +1,75 @@
+/* Farben und Schrift für die ganze Seite. */
+:root {
+  font-family: Arial, sans-serif;
+  color: #24231f;
+  background: #f5f2eb;
+}
+/* Einheitliche Abstände und Box-Größen. */
+* { box-sizing: border-box; }
+/* Grundlayout mit gut lesbarer Zeilenlänge. */
+body { margin: 0; }
+/* Kopfzeile verteilt Marke und Zusatztext. */
+.kopf { display: flex; justify-content: space-between; align-items: center; padding: 24px 7%; border-bottom: 1px solid #ded9ce; }
+/* Markenname bleibt kräftig und gut erkennbar. */
+.marke { color: #24231f; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-decoration: none; }
+/* Zusatztext wirkt zurückhaltend. */
+.profil, .listen-kopf span { color: #716e66; font-size: 14px; }
+/* Hauptinhalt sitzt mittig auf der Seite. */
+main { max-width: 1120px; margin: 0 auto; padding: 70px 32px 48px; }
+/* Kleine Einleitung hebt sich mit der Akzentfarbe ab. */
+.augenbraue { margin: 0 0 12px; color: #a34f35; font-size: 13px; font-weight: 700; letter-spacing: .08em; }
+/* Die Hauptüberschrift setzt den visuellen Schwerpunkt. */
+h1 { max-width: 700px; margin: 0; font-family: Georgia, serif; font-size: clamp(38px, 6vw, 64px); font-weight: 500; line-height: 1.05; letter-spacing: -.04em; }
+/* Der Erklärungstext bleibt angenehm schmal. */
+.beschreibung { max-width: 580px; margin: 18px 0 0; color: #625f58; font-size: 17px; line-height: 1.6; }
+/* Kopf der Kartenliste richtet Titel und Anzahl aus. */
+.listen-kopf { display: flex; justify-content: space-between; align-items: baseline; margin: 58px 0 18px; }
+/* Überschrift der Liste bleibt kompakt. */
+h2 { margin: 0; font-family: Georgia, serif; font-size: 27px; font-weight: 500; }
+/* Karten stehen nebeneinander und umbrechen bei Bedarf. */
+.karten { display: flex; flex-wrap: wrap; gap: 20px; }
+/* Jede Karte teilt sich in Titelbild und Textbereich. */
+.karte { flex: 1 1 260px; overflow: hidden; background: #fffefa; border: 1px solid #e6e1d7; border-radius: 12px; }
+/* Farbige Titelbilder geben den drei Serien eigene Stimmung. */
+.poster { display: flex; min-height: 190px; flex-direction: column; justify-content: space-between; padding: 22px; color: #fffaf0; }
+/* Grün erinnert an Severances Büro-Welt. */
+.poster-severance { background: #46675d; }
+/* Rostrot passt zur hektischen Restaurantküche. */
+.poster-bear { background: #9b5538; }
+/* Dunkelblau passt zur geheimnisvollen Zeitreise. */
+.poster-dark { background: #303b4b; }
+/* Großes Zeichen macht jedes Titelbild wiedererkennbar. */
+.poster span { font-family: Georgia, serif; font-size: 46px; font-weight: 700; line-height: .95; }
+/* Kleine Zeile ergänzt das Plakatmotiv. */
+.poster small { font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+/* Textbereich der Karte ordnet Status und Beschreibung. */
+.karten-inhalt { padding: 20px; }
+/* Status erscheint als gut lesbares Etikett. */
+.status { display: inline-block; margin: 0 0 12px; padding: 6px 9px; border-radius: 20px; font-size: 11px; font-weight: 700; }
+/* Beige markiert Serien für später. */
+.status-wunsch { color: #72542b; background: #f4e8c9; }
+/* Grün markiert die aktuell laufende Serie. */
+.status-aktuell { color: #315a4b; background: #dcebe1; }
+/* Grau markiert bereits gesehene Serien. */
+.status-gesehen { color: #545a68; background: #e7e8ee; }
+/* Serientitel sind klar vom Status getrennt. */
+h3 { margin: 0; font-family: Georgia, serif; font-size: 25px; }
+/* Metadaten sind kleiner als der Beschreibungstext. */
+.info { margin: 8px 0 14px; color: #716e66; font-size: 13px; }
+/* Notiztext bleibt dunkel genug für guten Kontrast. */
+.notiz { margin: 0; color: #45433e; font-size: 14px; line-height: 1.5; }
+/* Fußzeile schließt die Seite ruhig ab. */
+footer { padding: 22px; border-top: 1px solid #ded9ce; color: #716e66; font-size: 13px; text-align: center; }
+/* Auf schmalen Handys rücken Inhalte näher zusammen. */
+@media (max-width: 600px) {
+  /* Kopfzeile darf bei sehr schmalen Breiten umbrechen. */
+  .kopf { flex-wrap: wrap; gap: 10px; padding: 18px 20px; }
+  /* Hauptinhalt nutzt die schmale Bildschirmbreite. */
+  main { padding: 48px 20px 36px; }
+  /* Karten erhalten auf dem Handy eine einheitliche Breite. */
+  .karte { flex-basis: 100%; }
+  /* Das Titelbild wird auf kleinen Displays etwas niedriger. */
+  .poster { min-height: 150px; }
+  /* Listenüberschrift und Anzahl bekommen auch schmal Platz. */
+  .listen-kopf { flex-wrap: wrap; gap: 8px; margin-top: 42px; }
+}
